@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioSmart - Alejandro Ramirez</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --color-primario: #003366; /* Azul corporativo */
+            --color-acento: #c19a6b;   /* Dorado suave */
+            --color-fondo: #f4f7f6;
+            --color-texto: #2d3436;
+            --fuente-principal: 'Poppins', sans-serif;
+        }
+
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--fuente-principal);
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .biosmart-card {
+            background: #fff;
+            max-width: 450px;
+            width: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        /* --- IMAGEN BANNER (Proporción solicitada) --- */
+        .banner-img {
+            width: 100%;
+            height: 200px; 
+            object-fit: cover;
+            display: block;
+            background-color: #ddd;
+        }
+
+        /* --- PERFIL --- */
+        .profile-header {
+            padding: 25px 20px 10px;
+            text-align: center;
+        }
+
+        .profile-header h1 {
+            font-size: 1.8rem;
+            color: var(--color-primario);
+            font-weight: 700;
+        }
+
+        .profile-header span {
+            font-size: 1rem;
+            color: var(--color-acento);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* --- BIO Y LOGROS --- */
+        .content-section {
+            padding: 20px;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .bio-text {
+            margin-bottom: 20px;
+            text-align: center;
+            color: #636e72;
+        }
+
+        .highlights {
+            background: #fcfcfc;
+            border-left: 4px solid var(--color-primario);
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .highlights h3 {
+            font-size: 1rem;
+            margin-bottom: 10px;
+            color: var(--color-primario);
+        }
+
+        .highlights ul {
+            list-style: none;
+        }
+
+        .highlights li {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+
+        .highlights li i {
+            color: #2ecc71;
+            margin-right: 10px;
+            font-size: 0.9rem;
+        }
+
+        /* --- BOTONES --- */
+        .action-buttons {
+            padding: 10px 20px 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-family: var(--fuente-principal);
+        }
+
+        .btn-calendar {
+            background-color: var(--color-primario);
+            color: #fff;
+        }
+
+        .btn-calendar:hover {
+            background-color: #002244;
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: #fff;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1ebe57;
+            transform: translateY(-2px);
+        }
+
+        .btn i {
+            margin-right: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+            color: #b2bec3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="biosmart-card">
+    
+    <img src="imagen1.jpg" alt="Alejandro Ramirez" class="banner-img">
+
+    <div class="profile-header">
+        <h1>Alejandro Ramirez</h1>
+        <span>Asesor Comercial</span>
+    </div>
+
+    <div class="content-section">
+        <p class="bio-text">
+            Estratega comercial con más de 10 años transformando objetivos en resultados medibles. Especialista en optimización de procesos de venta y expansión de mercado.
+        </p>
+
+        <div class="highlights">
+            <h3>Logros Destacados</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> +5M USD en ventas cerradas en 2025.</li>
+                <li><i class="fas fa-check-circle"></i> Líder de equipo comercial en 3 países.</li>
+                <li><i class="fas fa-check-circle"></i> Experto en negociación B2B de alto nivel.</li>
+            </ul>
+        </div>
+
+        <div class="highlights">
+            <h3>¿Por qué ser parte de mi equipo?</h3>
+            <p style="font-size: 0.9rem; color: #636e72;">
+                Ofrecemos un ecosistema de crecimiento acelerado, mentoría directa en estrategias de cierre y acceso a una red de contactos élite en la región.
+            </p>
+        </div>
+    </div>
+
+    <div class="action-buttons">
+        <a href="#" class="btn btn-calendar">
+            <i class="far fa-calendar-check"></i> Agendar Cita
+        </a>
+
+        <a href="https://wa.me/51990582170?text=Hola%20Alejandro,%20me%20gustaría%20agendar%20una%20reunión%20contigo." 
+           class="btn btn-whatsapp" 
+           target="_blank">
+            <i class="fab fa-whatsapp"></i> Contacto Directo
+        </a>
+    </div>
+
+    <footer>
+        <p>FlowLite Systems</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
