@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BioSmart - Alejandro Ramirez</title>
+    <title>BioSmart - Alejandro Ramírez</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
         :root {
@@ -40,10 +40,10 @@
             box-shadow: 0 15px 35px rgba(0,0,0,0.1);
         }
 
-        /* --- IMAGEN BANNER (Proporción solicitada) --- */
+        /* --- IMAGEN BANNER --- */
         .banner-img {
             width: 100%;
-            height: 200px; 
+            height: 220px; 
             object-fit: cover;
             display: block;
             background-color: #ddd;
@@ -62,14 +62,14 @@
         }
 
         .profile-header span {
-            font-size: 1rem;
+            font-size: 0.95rem;
             color: var(--color-acento);
             font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 1px;
         }
 
-        /* --- BIO Y LOGROS --- */
+        /* --- CONTENIDO --- */
         .content-section {
             padding: 20px;
             font-size: 0.95rem;
@@ -85,14 +85,14 @@
         .highlights {
             background: #fcfcfc;
             border-left: 4px solid var(--color-primario);
-            padding: 15px;
+            padding: 18px;
             margin-bottom: 20px;
             border-radius: 0 10px 10px 0;
         }
 
         .highlights h3 {
             font-size: 1rem;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
             color: var(--color-primario);
         }
 
@@ -101,66 +101,56 @@
         }
 
         .highlights li {
-            margin-bottom: 8px;
+            margin-bottom: 10px;
             display: flex;
             align-items: center;
+            font-size: 0.9rem;
         }
 
         .highlights li i {
             color: #2ecc71;
-            margin-right: 10px;
-            font-size: 0.9rem;
+            margin-right: 12px;
+            font-size: 1rem;
         }
 
-        /* --- BOTONES --- */
+        /* --- BOTÓN ÚNICO DE ALTO IMPACTO --- */
         .action-buttons {
             padding: 10px 20px 30px;
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
         }
 
-        .btn {
+        .btn-whatsapp {
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 14px;
-            border-radius: 12px;
+            width: 100%;
+            padding: 16px;
+            border-radius: 14px;
             text-decoration: none;
-            font-weight: 600;
+            font-weight: 700;
+            font-size: 1rem;
             transition: all 0.3s;
             border: none;
             cursor: pointer;
             font-family: var(--fuente-principal);
-        }
-
-        .btn-calendar {
-            background-color: var(--color-primario);
-            color: #fff;
-        }
-
-        .btn-calendar:hover {
-            background-color: #002244;
-            transform: translateY(-2px);
-        }
-
-        .btn-whatsapp {
             background-color: #25D366;
             color: #fff;
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
         }
 
         .btn-whatsapp:hover {
             background-color: #1ebe57;
             transform: translateY(-2px);
+            box-shadow: 0 12px 24px rgba(37, 211, 102, 0.4);
         }
 
-        .btn i {
-            margin-right: 10px;
+        .btn-whatsapp i {
+            margin-right: 12px;
+            font-size: 1.3rem;
         }
 
         footer {
             text-align: center;
-            padding: 20px;
+            padding: 0 20px 20px;
             font-size: 0.8rem;
             color: #b2bec3;
         }
@@ -170,10 +160,10 @@
 
 <div class="biosmart-card">
     
-    <img src="imagen1.jpg" alt="Alejandro Ramirez" class="banner-img">
+    <img src="imagen1.jpg" alt="Alejandro Ramírez" class="banner-img">
 
     <div class="profile-header">
-        <h1>Alejandro Ramirez</h1>
+        <h1>Alejandro Ramírez</h1>
         <span>Asesor Comercial</span>
     </div>
 
@@ -183,31 +173,20 @@
         </p>
 
         <div class="highlights">
-            <h3>Logros Destacados</h3>
+            <h3>Trayectoria y Capacidad</h3>
             <ul>
                 <li><i class="fas fa-check-circle"></i> +5M USD en ventas cerradas en 2025.</li>
-                <li><i class="fas fa-check-circle"></i> Líder de equipo comercial en 3 países.</li>
-                <li><i class="fas fa-check-circle"></i> Experto en negociación B2B de alto nivel.</li>
+                <li><i class="fas fa-check-circle"></i> Liderazgo de equipos comerciales en la región.</li>
+                <li><i class="fas fa-check-circle"></i> Especialista en negociación B2B de alto valor.</li>
             </ul>
-        </div>
-
-        <div class="highlights">
-            <h3>¿Por qué ser parte de mi equipo?</h3>
-            <p style="font-size: 0.9rem; color: #636e72;">
-                Ofrecemos un ecosistema de crecimiento acelerado, mentoría directa en estrategias de cierre y acceso a una red de contactos élite en la región.
-            </p>
         </div>
     </div>
 
     <div class="action-buttons">
-        <a href="#" class="btn btn-calendar">
-            <i class="far fa-calendar-check"></i> Agendar Cita
-        </a>
-
-        <a href="https://wa.me/51990582170?text=Hola%20Alejandro,%20me%20gustaría%20agendar%20una%20reunión%20contigo." 
-           class="btn btn-whatsapp" 
+        <a href="https://wa.me/51999541711?text=Hola%20Alejandro,%20vi%20tu%20tarjeta%20y%20me%20gustar%C3%ADa%20conversar%20contigo." 
+           class="btn-whatsapp" 
            target="_blank">
-            <i class="fab fa-whatsapp"></i> Contacto Directo
+            <i class="fab fa-whatsapp"></i> Iniciar Conversación Directa
         </a>
     </div>
 
@@ -219,3 +198,5 @@
 
 </body>
 </html>
+
+```
